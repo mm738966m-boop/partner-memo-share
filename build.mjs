@@ -9,7 +9,7 @@ const OUT = process.env.OUT || 'index.html';
 const TITLE = process.env.TITLE;
 const DESC = process.env.DESC;
 const P = process.env.P || '';
-const URL_ = 'https://mm738966m-boop.github.io/partner-memo-share/';
+const URL_ = 'https://go.fulfull.jp/partner-memo-share/';
 const PAGE_URL = URL_ + (OUT === 'index.html' ? '' : OUT.replace(/index\.html$/, ''));
 const b64 = u8 => Buffer.from(u8).toString('base64');
 const salt = crypto.getRandomValues(new Uint8Array(16));
